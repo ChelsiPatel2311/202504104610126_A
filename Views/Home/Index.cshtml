@@ -1,0 +1,22 @@
+﻿@model List<TodoApp.Models.TodoItem>
+
+<h2>To-Do List</h2>
+
+<form method="post" asp-action="Create">
+    <input type="text" name="title" placeholder="Enter task" required />
+    <button type="submit">Add</button>
+</form>
+
+<ul>
+@foreach (var item in Model)
+{
+    <li>
+        <span style="text-decoration:@(item.IsCompleted ? "line-through" : "none")">
+            @item.Title
+        </span>
+
+        <a asp-action="Toggle" asp-route-id="@item.Id"></a>
+        <a asp-action="Delete" asp-route-id="@item.Id"></a>
+    </li>
+}
+</ul>

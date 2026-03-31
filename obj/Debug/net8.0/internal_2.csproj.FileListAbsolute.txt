@@ -1,0 +1,7 @@
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.AssemblyInfoInputs.cache
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.AssemblyInfo.cs
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.csproj.CoreCompileInputs.cache
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.MvcApplicationPartsAssemblyInfo.cache
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.RazorAssemblyInfo.cache
+/home/student/Documents/devops/Int2_126/internal_2/obj/Debug/net8.0/internal_2.RazorAssemblyInfo.cs
